@@ -61,7 +61,8 @@
 		"prepack": "clean-publish-scripts -c",
 		"postpack": "clean-publish-scripts -r",
 		"osv-scan": "osv-scanner .",
-		"g": "run-s prepublishOnly format:all osv-scan"
+		"g": "run-s prepublishOnly format:all osv-scan",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@heiwa4126/clean-publish-scripts": "^0.0.6",
