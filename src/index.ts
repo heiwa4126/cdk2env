@@ -1,5 +1,5 @@
 import { readFile, writeFile } from "node:fs/promises";
-import { escapeShellValue, generateVariableName } from "./utils.js";
+import { escapeShellValue, generateVariableName } from "./utils.ts";
 
 /**
  * Options for converting CDK outputs to shell export file
@@ -98,5 +98,5 @@ export async function convertOutputsToShell(options: ConvertOptions): Promise<vo
 }
 
 // Re-export types and utilities that might be useful for library users
-export { escapeShellValue, generateVariableName, sanitizeVariableName } from "./utils.js";
+export { escapeShellValue, generateVariableName, sanitizeVariableName } from "./utils.ts";
 export type { CdkOutputs };
