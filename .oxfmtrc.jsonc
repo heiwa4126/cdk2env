@@ -10,6 +10,6 @@
 	"semi": true,
 	"arrowParens": "always",
 	"bracketSameLine": false,
-	"bracketSpacing": true
-	// "ignorePatterns": ["**/*.html", "**/*.htm", "**/*.css"]
+	"bracketSpacing": true,
+	"ignorePatterns": ["test/fixtures/*.json"]
 }

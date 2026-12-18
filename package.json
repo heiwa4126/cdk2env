@@ -65,15 +65,15 @@
 		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@heiwa4126/clean-publish-scripts": "^0.0.6",
-		"@types/node": "^26.6.11",
+		"@heiwa4126/clean-publish-scripts": "^0.0.7",
+		"@types/node": "^26.6.12",
 		"npm-run-all2": "^9.1.0",
-		"oxfmt": "^0.80.0",
-		"oxlint": "^1.96.0",
-		"tsdown": "^0.23.8",
+		"oxfmt": "^0.83.0",
+		"oxlint": "^1.98.0",
+		"tsdown": "^0.23.10",
 		"tsup": "^9.0.0",
-		"tsx": "^4.23.15",
-		"typescript": "^7.0.2",
+		"tsx": "^4.23.16",
+		"typescript": "^7.1.2",
 		"vitest": "^5.1.2"
 	},
 	"engines": {

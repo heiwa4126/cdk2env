@@ -1,6 +1,6 @@
 {
 	"$schema": "./node_modules/oxlint/configuration_schema.json",
-	"plugins": ["react"],
+	"plugins": ["react", "typescript"],
 	"categories": {},
 	"rules": {
 		// biome: noParameterAssign
@@ -13,6 +13,30 @@
 		"@typescript-eslint/prefer-as-const": "error",
 		// biome: noInferrableTypes
 		"@typescript-eslint/no-inferrable-types": "error",
+		// Type-aware rules from typescript-eslint's recommended-type-checked-only config
+		"typescript/await-thenable": "warn",
+		"typescript/no-array-delete": "warn",
+		"typescript/no-base-to-string": "warn",
+		"typescript/no-duplicate-type-constituents": "warn",
+		"typescript/no-floating-promises": "warn",
+		"typescript/no-for-in-array": "warn",
+		"typescript/no-implied-eval": "warn",
+		"typescript/no-misused-promises": "warn",
+		"typescript/no-redundant-type-constituents": "warn",
+		"typescript/no-unnecessary-type-assertion": "warn",
+		"typescript/no-unsafe-argument": "warn",
+		"typescript/no-unsafe-assignment": "warn",
+		"typescript/no-unsafe-call": "warn",
+		"typescript/no-unsafe-enum-comparison": "warn",
+		"typescript/no-unsafe-member-access": "warn",
+		"typescript/no-unsafe-return": "warn",
+		"typescript/no-unsafe-unary-minus": "warn",
+		"typescript/only-throw-error": "warn",
+		"typescript/prefer-promise-reject-errors": "warn",
+		"typescript/require-await": "warn",
+		"typescript/restrict-plus-operands": "warn",
+		"typescript/restrict-template-expressions": "warn",
+		"typescript/unbound-method": "warn",
 		// biome: useNumberNamespace (prefer Number.isNaN etc.)
 		"unicorn/prefer-number-properties": "error",
 		// biome: useSelfClosingElements
