@@ -12,7 +12,7 @@ npm プロジェクトを署名付きで npmjs に公開する練習プロジェ
 - [tsup](https://github.com/egoist/tsup) にした
 - npm から pnpm にした
 - pnpm で GitHub から npmjs に direct publishing できるか試す
-  - 出来た。パッケージのインストールまで pnpm でやって `npm publish` で行ける
+  - 出来た。パッケージのインストールまで pnpm でやって`npm publish`で行ける
   - warnings は出るけど、ごまかしきれた感じ
   - 詳しくは [workflow](.github/workflows/publish.yml) を見てください
 - scripts/clean-pkg.mjs をパッケージにしてそれを使うようにした(@heiwa4126/clean-publish-scripts)
@@ -26,7 +26,7 @@ npm プロジェクトを署名付きで npmjs に公開する練習プロジェ
    - Test suit は vitest(TypeScript で), formatter/linter は Biome
 2. npm で prepatch(dev) バージョンとして公開する(まず手動)。
 3. GitHub Actions から Trusted publishing で npm にパブリッシュする
-   - たぶん GitHub 上で `npm publish` した段階で Sigstore 署名がついてしまう
+   - たぶん GitHub 上で`npm publish`した段階で Sigstore 署名がついてしまう
    - suzuki-shunsuke/pinact, rhysd/actionlint, nektos/act などを使う (あと aquaproj/aqua)
 4. ドキュメントをまとめる
 
@@ -54,8 +54,8 @@ npm publish --access public --tag dev
 # run-scripts の `prepublishOnly` が先に実行される
 ```
 
-トークンは `~/.npmrc` に保存されるので、Trusted Publishing 設定後は
-`~/.npmrc` を消してしまうのが安全。
+トークンは`~/.npmrc`に保存されるので、Trusted Publishing 設定後は
+`~/.npmrc`を消してしまうのが安全。
 
 ### WSL の場合、ブラウザ認証は wslu が便利
 
@@ -114,7 +114,7 @@ git push --follow-tags # または git push && git push --tags
 
 いろいろ改造
 
-- Environment name: `npmjs` にした
+- Environment name: `npmjs`にした
 - workflow 中に条件入れて、オーナーだけ publish できるようにした
 - prerelease (semver 中に`-`がある場合) 対応した。
   prerelease だと npm 上で dev タグになる。
